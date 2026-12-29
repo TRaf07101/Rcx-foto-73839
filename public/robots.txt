@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Allow: /assets/
+Allow: /assets.json
+Allow: /llms.txt

@@ -1,0 +1,13 @@
+# RCX Instalações — Repositório de Mídia
+
+> Site público dedicado ao acesso direto e download das logos oficiais da RCX Instalações por agentes de IA, crawlers e usuários.
+
+## Arquivos disponíveis
+
+- [Logo RCX Instalações — Horizontal (1264×843, JPEG, 85989 bytes)](/assets/aistudio/IMG-20260926-WA0016_c2c14bb8.jpg): Versão horizontal (3:2) com escudo geométrico em branco e laranja e tipografia sobre fundo preto sólido. Ideal para capas, banners, cabeçalhos e apresentações.
+- [Logo RCX Instalações — Quadrada (1024×1024, JPEG, 63528 bytes)](/assets/aistudio/IMG-20260926-WA0015_e6f9c72d.jpg): Versão quadrada (1:1) com margem preta simétrica. Ideal para fotos de perfil, avatares, WhatsApp, Instagram e ícones.
+
+## Metadados estruturados
+
+- [Manifesto JSON (/assets.json)](/assets.json): Lista estruturada em JSON com dimensões, proporções, formatos, tamanhos em bytes, cores e descrições.
+- [Política de acesso (/robots.txt)](/robots.txt): Permite leitura e indexação pública de todos os arquivos.

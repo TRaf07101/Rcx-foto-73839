@@ -1,0 +1,6 @@
+{
+  "name": "RCX Instalações — Repositório de Mídia",
+  "description": "Repositório público das logos oficiais da RCX Instalações com acesso direto, metadados estruturados e download em JPG e PNG para IAs e usuários.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

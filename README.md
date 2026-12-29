@@ -1,11 +1,24 @@
-<div align="center">
+# RCX Instalações — Repositório de Mídia
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Site estático público criado para disponibilizar as logos oficiais da **RCX Instalações** com acesso direto, metadados estruturados e download em JPG e PNG para IAs, crawlers e usuários.
 
-  <h1>Built with AI Studio</h2>
+## Arquivos publicados
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- **Horizontal (3:2 · 1264×843 · JPEG):** `/assets/aistudio/IMG-20260926-WA0016_c2c14bb8.jpg`
+- **Quadrada (1:1 · 1024×1024 · JPEG):** `/assets/aistudio/IMG-20260926-WA0015_e6f9c72d.jpg`
+- **Manifesto JSON:** `/assets.json`
+- **Índice para modelos de linguagem:** `/llms.txt`
+- **Política de acesso:** `/robots.txt`
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Como executar localmente
 
-</div>
+```bash
+npm install
+npm run dev
+```
+
+Para gerar a versão de produção:
+
+```bash
+npm run build
+```

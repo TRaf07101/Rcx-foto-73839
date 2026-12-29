@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "brand": "RCX Instalações",
+  "title": "RCX Instalações — Repositório de Mídia",
+  "description": "Manifesto estruturado das logos oficiais da RCX Instalações para acesso direto por IAs, scripts e usuários.",
+  "language": "pt-BR",
+  "access": "public",
+  "files": [
+    {
+      "id": "rcx-horizontal",
+      "title": "Logo RCX Instalações — Horizontal",
+      "fileName": "rcx-instalacoes-logo-horizontal.jpg",
+      "originalFileName": "IMG-20260926-WA0016_c2c14bb8.jpg",
+      "path": "/assets/aistudio/IMG-20260926-WA0016_c2c14bb8.jpg",
+      "mimeType": "image/jpeg",
+      "format": "JPEG",
+      "orientation": "horizontal",
+      "aspectRatio": "3:2",
+      "width": 1264,
+      "height": 843,
+      "sizeBytes": 85989,
+      "backgroundColor": "#000000",
+      "accentColors": ["#FFFFFF", "#F9690E", "#000000"],
+      "description": "Versão horizontal da identidade visual RCX Instalações com escudo geométrico em branco e laranja e tipografia sobre fundo preto sólido.",
+      "recommendedUse": "Capas, banners, cabeçalhos de site, apresentações e documentos horizontais.",
+      "alt": "Logo horizontal da RCX Instalações com escudo geométrico branco e laranja ao lado do texto RCX Instalações sobre fundo preto"
+    },
+    {
+      "id": "rcx-quadrada",
+      "title": "Logo RCX Instalações — Quadrada",
+      "fileName": "rcx-instalacoes-logo-quadrada.jpg",
+      "originalFileName": "IMG-20260926-WA0015_e6f9c72d.jpg",
+      "path": "/assets/aistudio/IMG-20260926-WA0015_e6f9c72d.jpg",
+      "mimeType": "image/jpeg",
+      "format": "JPEG",
+      "orientation": "square",
+      "aspectRatio": "1:1",
+      "width": 1024,
+      "height": 1024,
+      "sizeBytes": 63528,
+      "backgroundColor": "#000000",
+      "accentColors": ["#FFFFFF", "#F9690E", "#000000"],
+      "description": "Versão quadrada da identidade visual RCX Instalações com margem simétrica sobre fundo preto sólido.",
+      "recommendedUse": "Fotos de perfil, avatares, WhatsApp, Instagram, ícones e miniaturas quadradas.",
+      "alt": "Logo quadrada da RCX Instalações centralizada com margem preta simétrica para avatares e perfis"
+    }
+  ]
+}
